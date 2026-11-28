@@ -1,4 +1,44 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.4
+Date: 2026. 11. 28
+  Features:
+    - The lightning rod now works from the equipment grid of vehicles, such as cars, tanks and spidertrons with Vehicle Grids. It attracts lightning whether or not anyone is inside, and sends the energy to the batteries in that vehicle's grid.
+    - If you ride in a vehicle that has a rod, its rod is used instead of the one in your armor.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.3
+Date: 2026. 11. 27
+  Changes:
+    - The recipe unlock check no longer runs on a timer. It now runs when the mod is added or changed, when research finishes, and when a force is created.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026. 11. 27
+  Bugfixes:
+    - The recipe now unlocks together with the lightning rod, whichever technology unlocks it, instead of being tied to one technology. This fixes it not unlocking when another mod changes the tech tree, such as Any Planet Start.
+    - Adding the mod to an existing save now unlocks the recipe for forces that can already craft the lightning rod.
+  Compatibility:
+    - Loads after Any Planet Start when it is installed.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 2026. 11. 14
+  Changes:
+    - The one-rod-per-grid message now appears at the cursor with a beep instead of in chat. The extra rod goes back to your cursor first, then your inventory.
+  Bugfixes:
+    - The hidden lightning attractor no longer shows a no-power icon over the player.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026. 11. 14
+  Features:
+    - Works on any planet or moon with lightning, not just Fulgora. This is detected from each planet's lightning properties, so planets added by other mods are included.
+    - Only one lightning rod equipment can be used per equipment grid. A second one is handed back to you with a sound and a message.
+  Locale:
+    - The item description now mentions other planets with lightning and the one-per-grid limit.
+---------------------------------------------------------------------------------------------------
+Version: 0.0.3
+Date: 2026. 11. 14
+  Locale:
+    - Fixed the item description, which still said the equipment stores energy. It sends captured energy straight to your batteries.
+    - Fixed a missing apostrophe in the capture efficiency setting description.
+---------------------------------------------------------------------------------------------------
 Version: 0.0.2
 Date: 2026. 10. 31
   Features:

@@ -1,12 +1,13 @@
 {
   "name": "WePlayLightningRodEquipment",
-  "version": "0.0.2",
+  "version": "0.1.4",
   "title": "WePlay: Lightning Rod Equipment",
   "author": "WePlay",
   "factorio_version": "2.1",
-  "description": "Personal equipment that attracts lightning on Fulgora and charges the batteries in your equipment grid.",
+  "description": "Personal equipment that attracts lightning on Fulgora and other planets with lightning, and charges the batteries in your equipment grid.",
   "dependencies": [
     "base",
-    "space-age"
+    "space-age",
+    "(?) any-planet-start"
   ]
 }

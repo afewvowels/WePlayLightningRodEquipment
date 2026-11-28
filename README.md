@@ -1,6 +1,6 @@
 # WePlay: Lightning Rod Equipment
 
-Personal equipment that attracts lightning on Fulgora and charges the batteries in your equipment grid.
+Personal equipment that attracts lightning on Fulgora and other planets with lightning, and charges the batteries in your equipment grid.
 
 <!-- Add a screenshot or render here, e.g. the item in an equipment grid or a strike landing on the player:
 ![Lightning Rod Equipment in an equipment grid](screenshots/equipment-grid.png)
@@ -8,12 +8,14 @@ Personal equipment that attracts lightning on Fulgora and charges the batteries 
 
 ## What it does
 
-Turn yourself into a walking lightning rod. While you wear **Lightning Rod Equipment** on **Fulgora**, nearby lightning is pulled toward you, and the captured energy goes straight into the battery equipment in your armor's grid.
+Turn yourself into a walking lightning rod. While you wear **Lightning Rod Equipment** on **Fulgora** or any other planet with lightning, nearby lightning is pulled toward you, and the captured energy goes straight into the battery equipment in your armor's grid.
 
 - **Personal lightning attractor:** strikes are drawn to you while the equipment is in your grid.
 - **Charges your batteries:** captured energy fills your grid's battery equipment, including modded batteries.
-- **Fulgora only:** the attractor is removed when you leave the planet, take the equipment off, or die.
-- **Competes with base attractors:** the default attraction range is 64 tiles, so while you wear it, it pulls strikes away from nearby lightning rods and collectors. Lower the range in the startup settings if you would rather share.
+- **Works on any planet with lightning:** Fulgora and any modded planet or moon that has lightning. The attractor is removed when you leave, take the equipment off, or die.
+- **Works in vehicles:** put a rod in the equipment grid of a car, tank, spidertron or other vehicle with a grid (for example with Vehicle Grids). It attracts lightning and charges that vehicle's batteries whether or not anyone is inside. If you ride in a vehicle that has a rod, its rod is used instead of the one in your armor.
+- **One per grid:** only one rod fits in each equipment grid. Extra ones are returned to your cursor with a beep.
+- **Competes with base attractors:** the default attraction range is 64 tiles, so it pulls strikes away from nearby lightning rods and collectors. Lower the range in the startup settings if you would rather share.
 
 ## Requirements
 
@@ -30,7 +32,7 @@ To install from source instead, copy this repository's folder into your Factorio
 
 ## Unlocking
 
-The equipment becomes craftable when you discover Fulgora.
+The equipment unlocks together with the lightning rod, whichever technology provides it. With Any Planet Start it is available whenever the lightning rod is.
 
 ## Settings
 

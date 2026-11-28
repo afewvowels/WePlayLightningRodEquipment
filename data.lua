@@ -32,6 +32,9 @@ attractor.energy_source = {
   type = "electric",
   usage_priority = "primary-output",
   buffer_capacity = capture_mj .. "MJ",
+  -- The attractor is never on a power network; do not alert about it.
+  render_no_power_icon = false,
+  render_no_network_icon = false,
 }
 
 -- Personal equipment. It is a battery itself, so the energy it captures is
