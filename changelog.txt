@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.5
+Date: 2026. 11. 30
+  Bugfixes:
+    - The hidden lightning attractor no longer discharges into the power network when it is inside a power pole's supply area. Captured energy now only goes to the batteries in the equipment grid.
+---------------------------------------------------------------------------------------------------
 Version: 0.1.4
 Date: 2026. 11. 28
   Features:

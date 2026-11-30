@@ -32,6 +32,11 @@ attractor.energy_source = {
   type = "electric",
   usage_priority = "primary-output",
   buffer_capacity = capture_mj .. "MJ",
+  -- Nothing may flow in or out through the power network. The captured energy
+  -- is moved into the equipment grid by control.lua, so if the attractor ends
+  -- up inside a power pole's supply area it must not discharge into it.
+  input_flow_limit = "0W",
+  output_flow_limit = "0W",
   -- The attractor is never on a power network; do not alert about it.
   render_no_power_icon = false,
   render_no_network_icon = false,
